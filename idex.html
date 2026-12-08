@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人电子学习档案 · 25计科1班</title>
+<style>
+  @page { size: 1280px 1720px; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #F1F5F9;
+    color: #1E293B;
+    line-height: 1.65;
+  }
+  .hero {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 60%, #2563EB 100%);
+    color: #FFFFFF;
+    padding: 38px 48px 34px 48px;
+  }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .pill {
+    display: inline-block;
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .hero h1 { margin: 0 0 8px 0; font-size: 30px; letter-spacing: 0.5px; }
+  .hero p { margin: 0; color: #CBD5E1; font-size: 14.5px; }
+  .container {
+    max-width: 1184px;
+    margin: 24px auto 32px auto;
+    padding: 0 24px;
+  }
+  .grid-2 {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  .card {
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 22px 26px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    border: 1px solid #E2E8F0;
+    margin-bottom: 20px;
+  }
+  .grid-2 .card { flex: 1; margin-bottom: 0; }
+  .sec-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0 0 14px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #EFF6FF;
+  }
+  .sec-num {
+    background: #2563EB;
+    color: #FFFFFF;
+    font-size: 12px;
+    padding: 2px 9px;
+    border-radius: 6px;
+  }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .tag {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  .note-grid { display: flex; gap: 16px; }
+  .note-item {
+    flex: 1;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-top: 4px solid #2563EB;
+    border-radius: 10px;
+    padding: 15px 16px;
+  }
+  .note-item.green { border-top-color: #059669; }
+  .note-item.amber { border-top-color: #D97706; }
+  .note-item h3 { margin: 0 0 8px 0; font-size: 15px; color: #0F172A; }
+  .note-item p { margin: 0; font-size: 13px; color: #475569; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  th {
+    background: #1E3A8A;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 10px 12px;
+    font-weight: 600;
+  }
+  td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #E2E8F0;
+    color: #334155;
+  }
+  tr:nth-child(even) td { background: #F8FAFC; }
+  .log-box {
+    background: #F8FAFC;
+    border-left: 4px solid #7C3AED;
+    padding: 13px 16px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 12px;
+  }
+  .log-box:last-child { margin-bottom: 0; }
+  .log-title { font-size: 14.5px; font-weight: 700; color: #5B21B6; margin-bottom: 4px; }
+  .log-text { font-size: 13.2px; color: #334155; margin: 0; }
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #64748B;
+    padding-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-top">
+      <span class="pill">个人电子学习档案 · E-Portfolio</span>
+      <span class="pill">访问权限：公开访问 / 凭链接访问</span>
+    </div>
+    <h1>计算机科学与技术专业 · 个人学习空间</h1>
+    <p>湖北第二师范学院 计算机与人工智能学院 · 25计科1（本）班 ｜ 课程：《学习科学与技术》《数据结构与算法》《Python程序设计》</p>
+  </div>
+
+  <div class="container">
+    <!-- 板块一 -->
+    <div class="grid-2">
+      <div class="card">
+        <div class="sec-title"><span class="sec-num">01</span> 个人简介</div>
+        <p style="margin:0; font-size:13.8px; color:#334155;">
+          计算机科学与技术专业本科生，具备扎实的 C++ 编程基础与算法竞赛训练习惯，日常在 Codeforces、AcWing、洛谷坚持算法训练。注重将学习科学中的认知工具与元认知方法应用于计算机专业学习，持续沉淀结构化知识库。
+        </p>
+        <div class="tag-row">
+          <span class="tag">C++ / 算法竞赛</span>
+          <span class="tag">Python 程序设计</span>
+          <span class="tag">知识可视化</span>
+          <span class="tag">元认知复盘</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="sec-title"><span class="sec-num">01</span> 本学期学习目标</div>
+        <ul style="margin:0; padding-left:18px; font-size:13.5px; color:#334155;">
+          <li><strong>算法与编程</strong>：熟练掌握 DP、图论搜索、并查集与单调栈，系统完成 Python 期末冲刺。</li>
+          <li><strong>学习科学应用</strong>：运用认知负荷理论与概念图工具优化专业课笔记与复习效率。</li>
+          <li><strong>持续输出沉淀</strong>：通过电子学习档案记录成长轨迹，形成可迁移的个人知识体系。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 板块二 -->
+    <div class="card">
+      <div class="sec-title"><span class="sec-num">02</span> 课程学习笔记精选（3篇）</div>
+      <div class="note-grid">
+        <div class="note-item">
+          <h3>笔记一：认知负荷与多媒体学习原则</h3>
+          <p><strong>《学习科学与技术》</strong><br>工作记忆容量有限，应严格消除外在认知负荷（冗余文字、无关动画），通过“去冗余、信号引导、分段呈现”提升相关认知负荷，促进长时记忆图式建构。</p>
+        </div>
+        <div class="note-item green">
+          <h3>笔记二：算法构造题的不变量思维</h3>
+          <p><strong>《数据结构与算法》</strong><br>面对操作类问题优先提取奇偶性、模运算余数或异或和等不变量；位运算问题优先按位拆解贡献；统一 1-based 模板与 <code>long long</code> 规避边界错误。</p>
+        </div>
+        <div class="note-item amber">
+          <h3>笔记三：从 C++ 到 Python 知识迁移</h3>
+          <p><strong>《Python 程序设计》</strong><br>利用正迁移快速对应 <code>list/dict/set</code> 与 STL 容器，掌握切片与列表推导式；同时警惕 <code>//</code> 整除、可变默认参数与深浅拷贝差异，避免负迁移。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 板块三 -->
+    <div class="card">
+      <div class="sec-title"><span class="sec-num">03</span> 实践作品展示（5件）</div>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:65px;">序号</th>
+            <th style="width:280px;">作品名称</th>
+            <th style="width:150px;">所属课程</th>
+            <th style="width:120px;">成果形式</th>
+            <th>核心内容与亮点说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>01</strong></td>
+            <td>《深度学习在图像识别中的应用研究综述》概念图</td>
+            <td>学习科学与技术</td>
+            <td>XMind / PNG</td>
+            <td>提炼知网专业文献核心架构，完整标注概念间语义关系词与跨分支关联。</td>
+          </tr>
+          <tr>
+            <td><strong>02</strong></td>
+            <td>《学习科学的核心概念》主题思维导图</td>
+            <td>学习科学与技术</td>
+            <td>XMind / PNG</td>
+            <td>4 大主分支 × 16 个核心子节点，层级色彩、徽章与曲线样式清晰美观。</td>
+          </tr>
+          <tr>
+            <td><strong>03</strong></td>
+            <td>学习科学核心概念 5 张知识卡片集</td>
+            <td>学习科学与技术</td>
+            <td>PDF（5页）</td>
+            <td>覆盖认知负荷、建构主义、元认知、知识迁移、支架式教学，结合计算机案例。</td>
+          </tr>
+          <tr>
+            <td><strong>04</strong></td>
+            <td>教学视频认知负荷评估与优化报告</td>
+            <td>学习科学与技术</td>
+            <td>Word 文档</td>
+            <td>三维度剖析教学视频高负荷问题，基于多媒体原则提出 2 条可落地优化方案。</td>
+          </tr>
+          <tr>
+            <td><strong>05</strong></td>
+            <td>个人 C++ 算法模板库与竞赛原创题设计</td>
+            <td>数据结构与算法</td>
+            <td>代码库 / 题面</td>
+            <td>沉淀二分、单调栈、并查集、组合数取模等模板，并参与小组程序设计竞赛命题。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 板块四 -->
+    <div class="card">
+      <div class="sec-title"><span class="sec-num">04</span> 学习反思日志</div>
+      <div class="log-box">
+        <div class="log-title">日志一：知识可视化如何切实降低专业学习中的认知负荷（2026-11-26）</div>
+        <p class="log-text">完成概念图与思维导图实训后发现，相比线性通读技术论文，通过节点拆分与关系词连接将隐性逻辑外显出来，能显著减轻工作记忆负担，并迅速暴露自己对模型原理理解的薄弱环节。</p>
+      </div>
+      <div class="log-box">
+        <div class="log-title">日志二：用元认知监控与检索练习重塑刷题与期末复习闭环（2026-12-06）</div>
+        <p class="log-text">过去容易陷入“看懂题解即学会”的错觉。引入元认知计划、过程监控与错题复盘后，强迫自己独立推导算法不变量并归类错因，同时借助 C++ 基础向 Python 进行对比迁移，复习效率大幅提高。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">《学习科学与技术》实验03 · 个人电子学习档案（可直接导入 Notion/语雀 或部署为个人博客）</div>
+</body>
+</html>
